@@ -1,0 +1,5 @@
+2026/07/14-00:58:14.838 19809 Creating DB /home/abdi/myp/elevenlabsforge/browser_profiles/profile_38828/Default/Local Storage/leveldb since it was missing.
+2026/07/14-00:58:14.878 19809 Reusing MANIFEST /home/abdi/myp/elevenlabsforge/browser_profiles/profile_38828/Default/Local Storage/leveldb/MANIFEST-000001
+2026/07/14-00:59:14.880 1980b Level-0 table #5: started
+2026/07/14-00:59:14.897 1980b Level-0 table #5: 180578 bytes OK
+2026/07/14-00:59:14.905 1980b Delete type=0 #3

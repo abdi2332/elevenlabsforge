@@ -1,0 +1,6 @@
+2026/07/14-01:02:00.790 19ed5 Creating DB /home/abdi/myp/elevenlabsforge/browser_profiles/profile_39042/Default/IndexedDB/https_elevenlabs.io_0.indexeddb.leveldb since it was missing.
+2026/07/14-01:02:00.805 19ed5 Reusing MANIFEST /home/abdi/myp/elevenlabsforge/browser_profiles/profile_39042/Default/IndexedDB/https_elevenlabs.io_0.indexeddb.leveldb/MANIFEST-000001
+2026/07/14-01:02:00.841 19ed6 Level-0 table #5: started
+2026/07/14-01:02:00.846 19ed6 Level-0 table #5: 1327 bytes OK
+2026/07/14-01:02:00.853 19ed6 Delete type=0 #3
+2026/07/14-01:02:00.853 19ed5 Manual compaction at level-0 from '\x00\x01\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x02\x00\x00\x00' @ 0 : 0; will stop at (end)
